@@ -23,6 +23,7 @@ a { color: var(--accent); }
        border: 1px solid var(--accent); text-decoration: none; font-weight: 600; }
 .btn:hover { background: #12306a; }
 footer { color: var(--muted); font-size: 15px; }
+.doc footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid #1f3a6e; }
 .doc h1 { font-size: 30px; margin: 24px 0 4px; }
 .doc h2 { font-size: 20px; margin: 28px 0 6px; color: var(--accent); }
 .muted { color: var(--muted); margin-top: 0; }
